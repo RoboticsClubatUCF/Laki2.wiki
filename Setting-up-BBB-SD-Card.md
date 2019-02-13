@@ -1,4 +1,4 @@
-###Setting up the BeagleBone Blue's SD card.
+Setting up the BeagleBone Blue's SD card.
 
 Setting up the Software: github.com/imfatan/test
 
