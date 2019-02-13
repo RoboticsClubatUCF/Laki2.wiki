@@ -1,0 +1,10 @@
+The connections assume the default wiring colors for both, double check if you order new wires.
+GPS | Connector
+Yellow -> 6 pin yellow
+Green -> 6 pin white
+Red -> 6 pin black
+Black -> 6 pin red
+Blue -> 4 pin red
+Orange -> 4 pin black
+
+Omit the connections to the 4 pin connector if not using the compass (namely for multi gps setups).
